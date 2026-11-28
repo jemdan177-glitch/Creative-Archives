@@ -34,12 +34,12 @@ Creative Archives is a group e-commerce website concept that brings together dif
 
 ```text
 final/
-├── index.html
-├── site.js
-├── style.css
-├── responsive.css
-└── images/
+├── images/
     └── (website images and artwork assets)
+├── index.html 
+├── responsive.css site.js style.css
+├── site.js
+└──  style.css
 ```
 
 ## How to run locally
