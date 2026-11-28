@@ -1,0 +1,199 @@
+
+@media (max-width: 1199.98px) {
+  .site-header .navbar-collapse {
+    padding-top: 16px;
+  }
+  .site-header .navbar-nav {
+    align-items: stretch;
+    gap: 0;
+  }
+  .site-header .nav-link {
+    padding: 10px 0;
+  }
+  .search-container {
+    margin: 10px 0 5px;
+    max-width: 350px;
+    width: 100%;
+  }
+  .header-actions {
+    width: 100%;
+    max-width: 402px;
+  }
+  .search-container input {
+    flex: 1;
+    width: auto;
+  }
+  .hero-section {
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 30px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .product-image {
+    height: 260px;
+  }
+}
+@media (max-width: 767.98px) {
+  .site-header .navbar {
+    padding: 13px 5%;
+  }
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 48px 6% 55px;
+    gap: 35px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(2.6rem, 10vw, 4.2rem);
+    letter-spacing: -1.7px;
+  }
+  .hero-description {
+    font-size: .96rem;
+  }
+  .hero-product {
+    min-height: 300px;
+    margin: 0 10px;
+  }
+  .hero-product > .hero-art {
+    height: 310px;
+  }
+  .hero-product-label {
+    left: -10px;
+    bottom: 10px;
+  }
+  .page-section {
+    padding: 65px 6%;
+  }
+  .about-section {
+    padding: 65px 6%;
+  }
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+  .section-description {
+    max-width: none;
+  }
+  .booking-fields {
+    grid-template-columns: 1fr;
+  }
+  .booking-message {
+    grid-column: auto;
+  }
+  .about-points {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    row-gap: 26px;
+  }
+  .product-image {
+    height: clamp(145px, 38vw, 240px);
+  }
+  .artwork-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .artwork-toolbar label,
+  .artwork-toolbar select,
+  .artwork-search-field {
+    width: 100%;
+  }
+  .artwork-count {
+    margin: 0;
+  }
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .featured-artist-frame {
+    height: 520px;
+  }
+  .artist-gallery {
+    grid-template-columns: 1fr;
+  }
+  .artist-gallery img {
+    height: 350px;
+  }
+  .elisha-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .contact-form {
+    padding: 22px;
+  }
+  .contact-fields {
+    grid-template-columns: 1fr;
+  }
+  .contact-fields label:last-child {
+    grid-column: auto;
+  }
+  .product-details {
+    padding: 16px;
+  }
+  .product-details h3 {
+    font-size: .9rem;
+  }
+  .product-description {
+    font-size: .74rem;
+    min-height: 60px;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+  .footer-contact {
+    grid-column: 1 / -1;
+  }
+  .site-footer {
+    padding: 45px 6% 20px;
+  }
+}
+@media (max-width: 420px) {
+  .Creative-Archives-logo {
+    font-size: 1.35rem;
+  }
+  .hero-buttons {
+    gap: 17px;
+  }
+  .btn-red {
+    gap: 13px;
+    padding: 14px;
+  }
+  .hero-product > .hero-art {
+    height: 255px;
+  }
+  .hero-product {
+    min-height: 260px;
+  }
+  .hero-product-label {
+    padding: 11px 12px;
+  }
+  .hero-product-label strong {
+    font-size: .75rem;
+  }
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-image {
+    height: 230px;
+  }
+  .product-description {
+    min-height: 0;
+  }
+  .dialog-details {
+    padding: 20px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 9px;
+  }
+}

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creatives Archive</title>
+  <meta name="theme-color" content="#f6f6f6">
+  <meta property="og:title" content="Creatives Archive  | Digital Art">
+  <meta property="og:type" content="website">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="navbar navbar-expand-xl container-fluid">
+      <a class="navbar-brand Creatives Archive -logo" href="#top" aria-label="Creative Archives homepage">
+        <img src="images/CREATIVE ARCHIVE LOGO.png" alt="Creative Archives logo">
+        CREATIVES <span> ARCHIVE </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#CreativesArchiveNav"
+        aria-controls="CreativesArchiveNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="CreativesArchiveNav">
+        <ul class="navbar-nav mx-xl-auto">
+          <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Artworks</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="header-actions">
+          <form class="search-container" role="search">
+            <input id="artwork-search" type="search" aria-label="Search artworks" placeholder="Search artworks...">
+            <button type="submit">Search</button>
+          </form>
+          <button class="cart-button" type="button" aria-label="Open shopping cart" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 7H6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="9.5" cy="20" r="1.5" fill="currentColor"/>
+              <circle cx="18" cy="20" r="1.5" fill="currentColor"/>
+            </svg>
+            <span class="cart-badge" aria-live="polite">0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span></span> Where Artist unite through creative projects.</p>
+        <h1>CREATIVES <span> ARCHIVE</span></h1>
+        <p class="hero-description">Where different forms of art combine. </p>
+        <div class="hero-buttons">
+          <a class="btn-red" href="#products">Browse Product <span>↗</span></a>
+          <a class="hero-secondary" href="#about">Discover Creatives Archive </a>
+        </div>
+      </div>
+      <div class="hero-product">
+        <div class="hero-glow"></div>
+        <img class="hero-art" src="images/CREATIVE ARCHIVE LOGO.png" fetchpriority="high" role="button" tabindex="0" aria-label="Preview featured artwork">
+        <div class="hero-product-label"><span>Creatives Archive Logo!</span></div>
+      </div>
+    </section>
+
+    <section class="about-section page-section" id="about">
+      <div class="section-heading">
+        <div><p class="section-kicker">WELCOME TO CREATIVES ARCHIVE</p><h2>Art for<br>every <span>Person.</span></h2></div>
+      </div>
+      <div class="about-points">
+        <article><span class="point-number">01</span><div><h3>Made by a Real Artist!</h3><p>Every listing names what the artist used.</p></div></article>
+        <article><span class="point-number">02</span><div><h3>Fast Delivery!</h3><p>Get your order soon after checkout.</p></div></article>
+        <article><span class="point-number">03</span><div><h3>Clear Licensing!</h3><p>Each order spells out what is allowed for personal and commercial use.</p></div></article>
+      </div>
+    </section>
+
+    <section class="products-section page-section" id="products">
+      <div class="section-heading">
+        <div><p class="section-kicker">NEW DROPS</p><h2>Digital <span>Products.</span></h2></div>
+      </div>
+      <div class="artwork-toolbar" role="group" aria-label="Artwork browsing controls">
+        <label>Style
+          <select id="category-filter" aria-label="Filter artworks by style">
+            <option value="all">All styles</option>
+            <option value="duo illustrations">DUO Illustrations</option>
+            <option value="solo illustration">SOLO Illustration</option>
+            <option value="character sheet">CHARACTER SHEET</option>
+            <option value="chibi illustration">CHIBI Illustration</option>
+            <option value="book cover">BOOK Cover</option>
+            <option value="movie poster">MOVIE Poster</option>
+            <option value="graphic design">GRAPHIC Design</option>
+            <option value="portfolio">PORTFOLIO</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sort-artworks" aria-label="Sort artworks">
+            <option value="featured">Featured</option>
+            <option value="name">Name: A to Z</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+          </select>
+        </label>
+        <label>Search
+          <input id="artwork-section-search" class="artwork-search-field" type="search" aria-label="Search artworks" placeholder="Search artworks...">
+        </label>
+        <p id="artwork-count" class="artwork-count" aria-live="polite"></p>
+      </div>
+
+      <div class="product-grid">
+        <h3 class="product-row-heading">Maikee's section</h3>
+        <article class="product-card featured-card" data-price="750">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview DUO Illustrations"><span class="product-tag">EXCLUSIVE</span><img src="images/halo.png" alt="Duo Art"></div>
+          <div class="product-details"><p class="product-category">DUO Illustrations</p><h3>DUO Illustrations</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Maikee Galang</dd></div><div><dt>Year</dt><dd>2024</dd></div><div><dt>Software</dt><dd>MEDIBANG PAINT PRO</dd></div></dl><div class="product-bottom"><strong>₱800.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="DUO Illustrations" data-price="850">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="550">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview CHIBI Illustration"><span class="product-tag tag-new">ADVERTISING</span><img src="images/sesign.png" alt="Chibi Art"></div>
+          <div class="product-details"><p class="product-category">CHIBI Illustration</p><h3>CHIBI Illustration</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Maikee Galang</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Software</dt><dd>PROCREATE</dd></div></dl><div class="product-bottom"><strong>₱500.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="CHIBI Illustration" data-price="500">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="600">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview SOLO Illustratio"><span class="product-tag tag-new">LIMITED RUN</span><img src="images/marusister.jpg" alt="Solo Art"></div>
+          <div class="product-details"><p class="product-category">SOLO Illustration</p><h3>SOLO Illustration</h3><p class="product-description">JPG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Maikee Galang</dd></div><div><dt>Year</dt><dd>2025</dd></div><div><dt>Software</dt><dd>ADOBE PHOTOSHOP</dd></div></dl><div class="product-bottom"><strong>₱450.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="SOLO Illustration" data-price="450">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="500">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview CHARACTER SHEET"><span class="product-tag">NEW</span><img class="image-portrait" src="images/hey.jpg" alt="Character Sheet"></div>
+          <div class="product-details"><p class="product-category">CHARACTER SHEET</p><h3>CHARACTER SHEET</h3><p class="product-description">JPG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Maikee Galang</dd></div><div><dt>Year</dt><dd>2023</dd></div><div><dt>Software</dt><dd>ADOBE PHOTOSHOP</dd></div></dl><div class="product-bottom"><strong>₱600.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="CHARACTER SHEET" data-price="600">Add to cart</button></div></div>
+        </article>
+        <h3 class="product-row-heading">Michaela's section</h3>
+        <article class="product-card featured-card" data-price="750">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview BOOK Cover"><span class="product-tag">EXCLUSIVE</span><img src="images/COVER 2.png" alt="COVER "></div>
+          <div class="product-details"><p class="product-category">BOOK Cover</p><h3>BOOK Cover</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Michaela Iscala</dd></div><div><dt>Year</dt><dd>2024</dd></div><div><dt>Software</dt><dd>ADOBE ILLUSTRATOR</dd></div></dl><div class="product-bottom"><strong>₱450.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="BOOK Cover" data-price="450">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="550">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview MOVIE Poster"><span class="product-tag tag-new">ADVERTISING</span><img src="images/LE9_ISCALA.png" alt="Movie poster"></div>
+          <div class="product-details"><p class="product-category">MOVIE Poster</p><h3>MOVIE Poster</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Michaela Iscala</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Software</dt><dd>ADOBE PHOTOSHOP</dd></div></dl><div class="product-bottom"><strong>₱450.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="MOVIE Poster" data-price="450">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="600">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview GRAPHIC Design"><span class="product-tag tag-new">LIMITED RUN</span><img src="images/Artboard 1.png" alt="Graphic Design"></div>
+          <div class="product-details"><p class="product-category">GRAPHIC Design</p><h3>GRAPHIC Design</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Michaela Iscala</dd></div><div><dt>Year</dt><dd>2025</dd></div><div><dt>Software</dt><dd>ADOBE PHOTOSHOP</dd></div></dl><div class="product-bottom"><strong>₱300.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="GRAPHIC Design" data-price="300">Add to cart</button></div></div>
+        </article>
+        <article class="product-card" data-price="500">
+          <div class="product-image" role="button" tabindex="0" aria-label="Preview PORTFOLIO"><span class="product-tag">NEW</span><img class="image-portrait" src="images/PORTFOLIO.png" alt="Portfolio"></div>
+          <div class="product-details"><p class="product-category">PORTFOLIO</p><h3>PORTFOLIO</h3><p class="product-description">PNG</p><dl class="product-meta"><div><dt>Artist</dt><dd>Michaela Iscala</dd></div><div><dt>Year</dt><dd>2023</dd></div><div><dt>Software</dt><dd>CANVAS</dd></div></dl><div class="product-bottom"><strong>₱700.00</strong><button class="inquiry-label add-to-cart" type="button" data-title="Vertical Artworks" data-price="700">Add to cart</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured-artist-section page-section" id="jeremie" aria-labelledby="jeremie-title">
+      <div class="section-heading artist-section-heading">
+        <div><p class="section-kicker">SELECTED PHOTOGRAPHY</p><h2 id="jeremie-title">Jeremie’s <span>Work.</span></h2></div>
+        <p class="section-description">Some moments I’ve had the chance to capture.</p>
+      </div>
+      <div class="artist-gallery">
+        <figure><img src="images/pickleball_portrait.jpg" alt="Portrait at Baseline Pickleball Club"><figcaption><span>01</span> Baseline Pickleball Club</figcaption></figure>
+        <figure><img src="images/pickleball_club.jpg" alt="Baseline Pickleball Club venue"><figcaption><span>02</span> Baseline Pickleball Club</figcaption></figure>
+        <figure><img src="images/reunion_couple.jpg" alt="Couple celebrating at a reunion"><figcaption><span>03</span> MPCC Batch 82 Reunion</figcaption></figure>
+        <figure><img src="images//reunion_ceremony.jpg" alt="Reunion ceremony moment"><figcaption><span>04</span> MPCC Batch 82 Reunion</figcaption></figure>
+      </div>
+      <div class="artist-booking-footer">
+        <button class="booking-button" type="button" aria-haspopup="dialog" aria-controls="booking-dialog">Book a session <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="elisha-section page-section" id="elisha" aria-labelledby="elisha-title">
+      <div class="elisha-gallery">
+        <img class="elisha-main" src="images/brownie2.png" alt="Chewy brownies by Elisha">
+        <div>
+          <img src="images/brownie1.png" alt="Brownie selection">
+          <img src="images/brownie3.png" alt="Grazing table treats">
+        </div>
+      </div>
+      <div class="elisha-details">
+        <p class="section-kicker">BAKING & EVENT CATERING</p>
+        <h2 id="elisha-title">Chewy Brownies &<br><span>Grazing Tables.</span></h2>
+        <p>Make your celebrations extra with homemade brownies and snacks. Whether for weddings, birthdays, or special events, Elisha brings something sweet and memorable to every occasion.</p>
+        <div class="elisha-services"><span>Baking Commissions</span><span>Grazing Tables</span></div>
+      </div>
+      <div class="elisha-booking-footer">
+        <button class="booking-button elisha-booking-button" type="button" aria-haspopup="dialog" aria-controls="elisha-booking-dialog">Book Elisha <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="contact-section page-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-information">
+        <div class="contact-heading">
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2 id="contact-title">Contact <span>Us.</span></h2>
+          <p>Ready to make your ideas come to life? Reach us directly or send a message below.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:creativearchives@gmail.com">
+            <span aria-hidden="true">✉</span>
+            creativearchives@gmail.com
+          </a>
+          <a href="https://www.instagram.com/carves/" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">◎</span>
+            @CArves
+          </a>
+          <a href="https://www.facebook.com/CreativeArchives" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">f</span>
+            Creative Archives
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" novalidate>
+        <div class="contact-fields">
+          <label>
+            First Name
+            <input type="text" name="firstName" autocomplete="given-name" required>
+          </label>
+          <label>
+            Last Name
+            <input type="text" name="lastName" autocomplete="family-name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+        </div>
+
+        <fieldset class="artist-selection">
+          <legend>Artist you want to contact</legend>
+          <label><input type="radio" name="artist" value="Maikee" required> Maikee</label>
+          <label><input type="radio" name="artist" value="Jeremie"> Jeremie</label>
+          <label><input type="radio" name="artist" value="Michaela"> Michaela</label>
+          <label><input type="radio" name="artist" value="Elisha"> Elisha</label>
+        </fieldset>
+
+        <label class="contact-message">
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <p class="contact-form-error" role="alert"></p>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <dialog class="artwork-dialog" aria-labelledby="preview-title">
+    <button class="dialog-close" type="button" aria-label="Close artwork preview">×</button>
+    <img class="dialog-art" src="" alt="">
+    <div class="dialog-details">
+      <p class="product-category"></p>
+      <h2 id="preview-title"></h2>
+      <p class="dialog-description"></p>
+      <dl class="product-meta dialog-meta"></dl>
+      <strong class="dialog-price"></strong>
+      <button class="inquiry-label dialog-inquiry add-to-cart" type="button">Add to cart</button>
+    </div>
+  </dialog>
+
+  <dialog class="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-header">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="cart-close" type="button" aria-label="Close shopping cart">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <strong>Total: <span class="cart-total">₱0.00</span></strong>
+      <button class="checkout-button" type="button">Checkout</button>
+    </div>
+    <p class="checkout-notice" role="status" hidden></p>
+  </dialog>
+
+  <dialog class="checkout-dialog" aria-labelledby="checkout-title">
+    <div class="cart-header">
+      <h2 id="checkout-title">Checkout</h2>
+      <button class="checkout-close" type="button" aria-label="Close checkout">×</button>
+    </div>
+    <form class="checkout-form">
+      <p class="checkout-intro">Review your order and enter your details. Email checkout is currently unavailable.</p>
+      <div class="checkout-summary">
+        <h3>Order summary</h3>
+        <div class="checkout-items"></div>
+        <p class="checkout-summary-total">Total <strong class="checkout-total">₱0.00</strong></p>
+      </div>
+      <label class="checkout-field">Full name
+        <input name="name" autocomplete="name" required>
+      </label>
+      <label class="checkout-field">Email address
+        <input name="email" type="email" autocomplete="email" required>
+      </label>
+      <label class="checkout-field">Note <span>(optional)</span>
+        <textarea name="note" rows="3"></textarea>
+      </label>
+      <p class="checkout-status" role="status" hidden></p>
+      <div class="checkout-actions">
+        <button class="checkout-back" type="button">Back to cart</button>
+        <button class="checkout-submit" type="submit">Purchase</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+    <div class="booking-header">
+      <div>
+        <p class="section-kicker">LET’S MAKE SOMETHING LAST</p>
+        <h2 id="booking-title">Book a <span>session.</span></h2>
+      </div>
+      <button class="booking-close" type="button" aria-label="Close booking form">×</button>
+    </div>
+    <p class="booking-intro">Tell Jeremie a little about what you have in mind. Your email app will open with a ready-to-send request.</p>
+    <form class="booking-form">
+      <div class="booking-fields">
+        <label>Full name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Email address
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <label>Session type
+          <select name="session" required>
+            <option value="">Choose a session</option>
+            <option>Portrait</option>
+            <option>Event</option>
+            <option>Brand or product</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Preferred date
+          <input name="date" type="date">
+        </label>
+        <label class="booking-message">What are you planning?
+          <textarea name="details" rows="4" placeholder="Share the location, occasion, or any details that will help us plan." required></textarea>
+        </label>
+      </div>
+      <p class="booking-status" role="status" hidden></p>
+      <div class="booking-actions">
+        <button class="booking-submit" type="submit">Continue to email <span aria-hidden="true">↗</span></button>
+        <a class="booking-email-fallback" href="mailto:creativearchives@gmail.com" hidden>Email creativearchives@gmail.com instead</a>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="booking-dialog elisha-booking-dialog" id="elisha-booking-dialog" aria-labelledby="elisha-booking-title">
+    <div class="booking-header">
+      <div>
+        <p class="section-kicker">BAKING & EVENT CATERING</p>
+        <h2 id="elisha-booking-title">Book <span>Elisha.</span></h2>
+      </div>
+      <button class="booking-close elisha-booking-close" type="button" aria-label="Close Elisha booking form">×</button>
+    </div>
+    <p class="booking-intro">Planning something sweet? Share a few details about your order or event. Your email app will open with a ready-to-send request.</p>
+    <form class="booking-form elisha-booking-form">
+      <div class="booking-fields">
+        <label>Full name
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>Email address
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <label>What can Elisha prepare?
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Brownies and baked treats</option>
+            <option>Grazing table</option>
+            <option>Both</option>
+            <option>Other catering request</option>
+          </select>
+        </label>
+        <label>Event or delivery date
+          <input name="date" type="date" required>
+        </label>
+        <label>Approximate guest count <span>(optional)</span>
+          <input name="guests" type="number" min="1" inputmode="numeric">
+        </label>
+        <label class="booking-message">Tell us about your order
+          <textarea name="details" rows="4" placeholder="Include your location, serving needs, flavors, or any other details." required></textarea>
+        </label>
+      </div>
+      <p class="booking-status elisha-booking-status" role="status" hidden></p>
+      <div class="booking-actions">
+        <button class="booking-submit elisha-booking-submit" type="submit">Continue to email <span aria-hidden="true">↗</span></button>
+        <a class="booking-email-fallback elisha-booking-email-fallback" href="mailto:creativearchives@gmail.com" hidden>Email creativearchives@gmail.com instead</a>
+      </div>
+    </form>
+  </dialog>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
